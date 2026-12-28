@@ -1,6 +1,6 @@
 # Hello, I'm Anthony
 
-I'm a Lead Product Manager with 10+ years in B2B SaaS. I am not a developer: I build and ship my own products with Claude Code.
+I'm a Lead Product Manager with 10+ years in B2B SaaS. I build and ship my own products with Claude Code.
 
 ## What I built
 
